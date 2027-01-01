@@ -1,0 +1,7 @@
+# Allowed list for tools.zibanka.com. Copy to allowed_users.csv on the server.
+# role: employee or client.  active: yes or no (no = blocked, kept for the record).
+# Changes apply straight away; no restart needed.
+email,role,active
+someone@zibanka.com,employee,yes
+clients@zibanka.com,client,yes
+former.staff@zibanka.com,employee,no
